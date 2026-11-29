@@ -2,16 +2,16 @@
   "corridor": "omr-bdt",
   "sendCurrency": "OMR",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-11-28T11:26:35.8676764Z",
+  "generatedAt": "2026-11-29T11:38:45.4699759Z",
   "midMarket": {
-    "rate": 324.3027,
+    "rate": 325.6607,
     "usdBdt": 124.7500,
-    "usdBdtDate": "2026-11-26",
+    "usdBdtDate": "2026-11-29",
     "usdBdtSource": "Bangladesh Bank (USD/BDT weighted average rate)",
-    "sendPerUsd": 0.38467148,
-    "crossRateDate": "2026-11-27",
+    "sendPerUsd": 0.38306737,
+    "crossRateDate": "2026-11-28",
     "crossRateSource": "fawazahmed0/currency-api",
-    "fetchedAt": "2026-11-28T11:26:08.2172277Z",
+    "fetchedAt": "2026-11-29T11:37:24.2239237Z",
     "stale": false
   },
   "providers": [
@@ -27,12 +27,12 @@
       "corridor": "omr-bdt",
       "sendCurrency": "OMR",
       "sendAmount": 100,
-      "rate": 324.3027,
+      "rate": 325.6607,
       "fee": 0,
-      "receiveAmount": 32430.27,
+      "receiveAmount": 32566.07,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-11-28T11:26:08.2172277Z",
+      "fetchedAt": "2026-11-29T11:37:24.2239237Z",
       "stale": false
     },
     {
@@ -40,12 +40,12 @@
       "corridor": "omr-bdt",
       "sendCurrency": "OMR",
       "sendAmount": 200,
-      "rate": 324.3027,
+      "rate": 325.6607,
       "fee": 0,
-      "receiveAmount": 64860.54,
+      "receiveAmount": 65132.14,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-11-28T11:26:08.2172277Z",
+      "fetchedAt": "2026-11-29T11:37:24.2239237Z",
       "stale": false
     }
   ],
@@ -71,8 +71,8 @@
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
-      "publishedAt": "2026-11-27T20:00:00Z",
-      "fetchedAt": "2026-11-28T11:26:35.8663674Z",
+      "publishedAt": "2026-11-28T20:00:00Z",
+      "fetchedAt": "2026-11-29T11:38:45.4685919Z",
       "stale": false
     },
     {
@@ -85,7 +85,7 @@
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2026-11-28T11:26:34.9627984Z",
+      "fetchedAt": "2026-11-29T11:38:45.2240705Z",
       "stale": false
     }
   ]
