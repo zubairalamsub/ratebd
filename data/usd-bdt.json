@@ -2,16 +2,16 @@
   "corridor": "usd-bdt",
   "sendCurrency": "USD",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-11-30T13:03:12.9611Z",
+  "generatedAt": "2026-12-01T20:34:22.2415807Z",
   "midMarket": {
     "rate": 124.7500,
     "usdBdt": 124.7500,
-    "usdBdtDate": "2026-11-30",
+    "usdBdtDate": "2026-12-01",
     "usdBdtSource": "Bangladesh Bank (USD/BDT weighted average rate)",
     "sendPerUsd": 1,
     "crossRateDate": "2026-11-30",
     "crossRateSource": "fawazahmed0/currency-api",
-    "fetchedAt": "2026-11-30T13:02:15.0890183Z",
+    "fetchedAt": "2026-12-01T20:34:13.0686799Z",
     "stale": false
   },
   "providers": [
@@ -37,7 +37,7 @@
       "receiveAmount": 62375.00,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-11-30T13:02:15.0890183Z",
+      "fetchedAt": "2026-12-01T20:34:13.0686799Z",
       "stale": false
     },
     {
@@ -45,12 +45,12 @@
       "corridor": "usd-bdt",
       "sendCurrency": "USD",
       "sendAmount": 500,
-      "rate": 124.750000,
+      "rate": 125.200000,
       "fee": 2.00,
-      "receiveAmount": 62125.50,
+      "receiveAmount": 62349.60,
       "deliveryMethod": "Not specified",
       "speed": "Not specified",
-      "fetchedAt": "2026-11-30T13:03:10.9153747Z",
+      "fetchedAt": "2026-12-01T20:34:20.1805985Z",
       "stale": false
     },
     {
@@ -63,7 +63,7 @@
       "receiveAmount": 124750.00,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-11-30T13:02:15.0890183Z",
+      "fetchedAt": "2026-12-01T20:34:13.0686799Z",
       "stale": false
     },
     {
@@ -71,12 +71,12 @@
       "corridor": "usd-bdt",
       "sendCurrency": "USD",
       "sendAmount": 1000,
-      "rate": 124.750000,
+      "rate": 125.200000,
       "fee": 4.00,
-      "receiveAmount": 124251.00,
+      "receiveAmount": 124699.20,
       "deliveryMethod": "Not specified",
       "speed": "Not specified",
-      "fetchedAt": "2026-11-30T13:03:12.9609066Z",
+      "fetchedAt": "2026-12-01T20:34:22.2413888Z",
       "stale": false
     }
   ],
@@ -92,13 +92,13 @@
       "provider": "SonaliExchange",
       "corridor": "usd-bdt",
       "sendCurrency": "USD",
-      "rate": 124.75,
+      "rate": 125.2,
       "deliveryMethod": "Not specified",
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2026-11-30T13:03:10.5714143Z",
+      "fetchedAt": "2026-12-01T20:34:20.0001746Z",
       "stale": false
     }
   ]
