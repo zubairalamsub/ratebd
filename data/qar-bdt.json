@@ -2,16 +2,16 @@
   "corridor": "qar-bdt",
   "sendCurrency": "QAR",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-01T20:35:32.2544291Z",
+  "generatedAt": "2026-12-03T01:46:22.8075012Z",
   "midMarket": {
     "rate": 34.2720,
     "usdBdt": 124.7500,
-    "usdBdtDate": "2026-12-01",
+    "usdBdtDate": "2026-12-02",
     "usdBdtSource": "Bangladesh Bank (USD/BDT weighted average rate)",
     "sendPerUsd": 3.64,
-    "crossRateDate": "2026-11-30",
+    "crossRateDate": "2026-12-01",
     "crossRateSource": "fawazahmed0/currency-api",
-    "fetchedAt": "2026-12-01T20:34:13.0686799Z",
+    "fetchedAt": "2026-12-03T01:44:47.6726883Z",
     "stale": false
   },
   "providers": [
@@ -32,7 +32,7 @@
       "receiveAmount": 34272.00,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-01T20:34:13.0686799Z",
+      "fetchedAt": "2026-12-03T01:44:47.6726883Z",
       "stale": false
     },
     {
@@ -45,7 +45,7 @@
       "receiveAmount": 68544.00,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-01T20:34:13.0686799Z",
+      "fetchedAt": "2026-12-03T01:44:47.6726883Z",
       "stale": false
     }
   ],
@@ -63,6 +63,19 @@
   ],
   "postedRates": [
     {
+      "provider": "AlMirqab",
+      "corridor": "qar-bdt",
+      "sendCurrency": "QAR",
+      "rate": 34.58,
+      "deliveryMethod": "Bank deposit",
+      "speed": "Not specified",
+      "partner": null,
+      "feeNote": null,
+      "publishedAt": null,
+      "fetchedAt": "2026-12-03T01:45:23.0606973Z",
+      "stale": false
+    },
+    {
       "provider": "HabibQatar",
       "corridor": "qar-bdt",
       "sendCurrency": "QAR",
@@ -74,19 +87,6 @@
       "publishedAt": null,
       "fetchedAt": "2026-11-14T09:53:17.0162914Z",
       "stale": true
-    },
-    {
-      "provider": "AlMirqab",
-      "corridor": "qar-bdt",
-      "sendCurrency": "QAR",
-      "rate": 34.31,
-      "deliveryMethod": "Bank deposit",
-      "speed": "Not specified",
-      "partner": null,
-      "feeNote": null,
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T20:34:32.503125Z",
-      "stale": false
     }
   ]
 }
