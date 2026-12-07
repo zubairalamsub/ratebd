@@ -2,16 +2,16 @@
   "corridor": "kwd-bdt",
   "sendCurrency": "KWD",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-06T11:29:48.7866267Z",
+  "generatedAt": "2026-12-07T12:49:06.284333Z",
   "midMarket": {
-    "rate": 399.4487,
-    "usdBdt": 124.3500,
-    "usdBdtDate": "2026-12-06",
+    "rate": 396.8967,
+    "usdBdt": 124.7500,
+    "usdBdtDate": "2026-12-07",
     "usdBdtSource": "Bangladesh Bank (USD/BDT weighted average rate)",
-    "sendPerUsd": 0.31130405,
-    "crossRateDate": "2026-12-05",
+    "sendPerUsd": 0.31431353,
+    "crossRateDate": "2026-12-07",
     "crossRateSource": "fawazahmed0/currency-api",
-    "fetchedAt": "2026-12-06T11:29:17.7345535Z",
+    "fetchedAt": "2026-12-07T12:48:50.2479842Z",
     "stale": false
   },
   "providers": [
@@ -28,29 +28,29 @@
   ],
   "quotes": [
     {
-      "provider": "MidMarket",
-      "corridor": "kwd-bdt",
-      "sendCurrency": "KWD",
-      "sendAmount": 100,
-      "rate": 399.4487,
-      "fee": 0,
-      "receiveAmount": 39944.87,
-      "deliveryMethod": "Not applicable",
-      "speed": "Not applicable",
-      "fetchedAt": "2026-12-06T11:29:17.7345535Z",
-      "stale": false
-    },
-    {
       "provider": "AlMulla",
       "corridor": "kwd-bdt",
       "sendCurrency": "KWD",
       "sendAmount": 100,
-      "rate": 404.0012921,
+      "rate": 403.6940742,
       "fee": 1.250,
-      "receiveAmount": 39895.13,
+      "receiveAmount": 39864.79,
       "deliveryMethod": "Bank deposit",
       "speed": "Within 2 days",
-      "fetchedAt": "2026-12-06T11:29:44.661448Z",
+      "fetchedAt": "2026-12-07T12:49:02.2302302Z",
+      "stale": false
+    },
+    {
+      "provider": "MidMarket",
+      "corridor": "kwd-bdt",
+      "sendCurrency": "KWD",
+      "sendAmount": 100,
+      "rate": 396.8967,
+      "fee": 0,
+      "receiveAmount": 39689.67,
+      "deliveryMethod": "Not applicable",
+      "speed": "Not applicable",
+      "fetchedAt": "2026-12-07T12:48:50.2479842Z",
       "stale": false
     },
     {
@@ -58,12 +58,12 @@
       "corridor": "kwd-bdt",
       "sendCurrency": "KWD",
       "sendAmount": 200,
-      "rate": 404.0012921,
+      "rate": 403.6940742,
       "fee": 1.250,
-      "receiveAmount": 80295.26,
+      "receiveAmount": 80234.20,
       "deliveryMethod": "Bank deposit",
       "speed": "Within 2 days",
-      "fetchedAt": "2026-12-06T11:29:48.7862755Z",
+      "fetchedAt": "2026-12-07T12:49:06.2840528Z",
       "stale": false
     },
     {
@@ -71,12 +71,12 @@
       "corridor": "kwd-bdt",
       "sendCurrency": "KWD",
       "sendAmount": 200,
-      "rate": 399.4487,
+      "rate": 396.8967,
       "fee": 0,
-      "receiveAmount": 79889.74,
+      "receiveAmount": 79379.34,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-06T11:29:17.7345535Z",
+      "fetchedAt": "2026-12-07T12:48:50.2479842Z",
       "stale": false
     }
   ],
@@ -97,8 +97,8 @@
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
-      "publishedAt": "2026-12-06T05:12:42.9148Z",
-      "fetchedAt": "2026-12-06T11:29:43.050153Z",
+      "publishedAt": "2026-12-07T11:59:14.2662Z",
+      "fetchedAt": "2026-12-07T12:49:00.478986Z",
       "stale": false
     }
   ]

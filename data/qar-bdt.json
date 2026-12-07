@@ -2,16 +2,16 @@
   "corridor": "qar-bdt",
   "sendCurrency": "QAR",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-06T11:30:48.7881765Z",
+  "generatedAt": "2026-12-07T12:50:06.2858372Z",
   "midMarket": {
-    "rate": 34.1621,
-    "usdBdt": 124.3500,
-    "usdBdtDate": "2026-12-06",
+    "rate": 34.2720,
+    "usdBdt": 124.7500,
+    "usdBdtDate": "2026-12-07",
     "usdBdtSource": "Bangladesh Bank (USD/BDT weighted average rate)",
     "sendPerUsd": 3.64,
-    "crossRateDate": "2026-12-05",
+    "crossRateDate": "2026-12-07",
     "crossRateSource": "fawazahmed0/currency-api",
-    "fetchedAt": "2026-12-06T11:29:17.7345535Z",
+    "fetchedAt": "2026-12-07T12:48:50.2479842Z",
     "stale": false
   },
   "providers": [
@@ -27,12 +27,12 @@
       "corridor": "qar-bdt",
       "sendCurrency": "QAR",
       "sendAmount": 1000,
-      "rate": 34.1621,
+      "rate": 34.2720,
       "fee": 0,
-      "receiveAmount": 34162.10,
+      "receiveAmount": 34272.00,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-06T11:29:17.7345535Z",
+      "fetchedAt": "2026-12-07T12:48:50.2479842Z",
       "stale": false
     },
     {
@@ -40,12 +40,12 @@
       "corridor": "qar-bdt",
       "sendCurrency": "QAR",
       "sendAmount": 2000,
-      "rate": 34.1621,
+      "rate": 34.2720,
       "fee": 0,
-      "receiveAmount": 68324.20,
+      "receiveAmount": 68544.00,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-06T11:29:17.7345535Z",
+      "fetchedAt": "2026-12-07T12:48:50.2479842Z",
       "stale": false
     }
   ],
@@ -79,13 +79,13 @@
       "provider": "AlMirqab",
       "corridor": "qar-bdt",
       "sendCurrency": "QAR",
-      "rate": 34.32,
+      "rate": 34.28,
       "deliveryMethod": "Bank deposit",
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2026-12-06T11:29:49.0713022Z",
+      "fetchedAt": "2026-12-07T12:49:06.4745687Z",
       "stale": false
     }
   ]
