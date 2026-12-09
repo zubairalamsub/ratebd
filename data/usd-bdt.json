@@ -2,16 +2,16 @@
   "corridor": "usd-bdt",
   "sendCurrency": "USD",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-08T13:59:50.1877382Z",
+  "generatedAt": "2026-12-09T16:01:43.9686578Z",
   "midMarket": {
-    "rate": 124.6600,
-    "usdBdt": 124.6600,
-    "usdBdtDate": "2026-12-08",
+    "rate": 124.6100,
+    "usdBdt": 124.6100,
+    "usdBdtDate": "2026-12-09",
     "usdBdtSource": "Bangladesh Bank (USD/BDT weighted average rate)",
     "sendPerUsd": 1,
-    "crossRateDate": "2026-12-07",
+    "crossRateDate": "2026-12-08",
     "crossRateSource": "fawazahmed0/currency-api",
-    "fetchedAt": "2026-12-08T13:59:41.7578953Z",
+    "fetchedAt": "2026-12-09T16:01:34.1445294Z",
     "stale": false
   },
   "providers": [
@@ -32,12 +32,12 @@
       "corridor": "usd-bdt",
       "sendCurrency": "USD",
       "sendAmount": 500,
-      "rate": 124.6600,
+      "rate": 124.6100,
       "fee": 0,
-      "receiveAmount": 62330.00,
+      "receiveAmount": 62305.00,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-08T13:59:41.7578953Z",
+      "fetchedAt": "2026-12-09T16:01:34.1445294Z",
       "stale": false
     },
     {
@@ -45,12 +45,12 @@
       "corridor": "usd-bdt",
       "sendCurrency": "USD",
       "sendAmount": 500,
-      "rate": 124.600000,
+      "rate": 124.500000,
       "fee": 2.00,
-      "receiveAmount": 62050.80,
+      "receiveAmount": 62001.00,
       "deliveryMethod": "Not specified",
       "speed": "Not specified",
-      "fetchedAt": "2026-12-08T13:59:48.1359379Z",
+      "fetchedAt": "2026-12-09T16:01:41.9189582Z",
       "stale": false
     },
     {
@@ -58,12 +58,12 @@
       "corridor": "usd-bdt",
       "sendCurrency": "USD",
       "sendAmount": 1000,
-      "rate": 124.6600,
+      "rate": 124.6100,
       "fee": 0,
-      "receiveAmount": 124660.00,
+      "receiveAmount": 124610.00,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-08T13:59:41.7578953Z",
+      "fetchedAt": "2026-12-09T16:01:34.1445294Z",
       "stale": false
     },
     {
@@ -71,12 +71,12 @@
       "corridor": "usd-bdt",
       "sendCurrency": "USD",
       "sendAmount": 1000,
-      "rate": 124.600000,
+      "rate": 124.500000,
       "fee": 4.00,
-      "receiveAmount": 124101.60,
+      "receiveAmount": 124002.00,
       "deliveryMethod": "Not specified",
       "speed": "Not specified",
-      "fetchedAt": "2026-12-08T13:59:50.1875264Z",
+      "fetchedAt": "2026-12-09T16:01:43.9684588Z",
       "stale": false
     }
   ],
@@ -98,7 +98,7 @@
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T13:59:47.8830826Z",
+      "fetchedAt": "2026-12-09T16:01:41.7660009Z",
       "stale": false
     }
   ]
