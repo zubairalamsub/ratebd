@@ -2,7 +2,7 @@
   "corridor": "kwd-bdt",
   "sendCurrency": "KWD",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-10T17:49:16.725061Z",
+  "generatedAt": "2026-12-11T19:07:58.5798219Z",
   "midMarket": {
     "rate": 399.7735,
     "usdBdt": 124.7400,
@@ -12,13 +12,13 @@
     "crossRateDate": "2026-12-10",
     "crossRateSource": "fawazahmed0/currency-api",
     "fetchedAt": "2026-12-10T17:48:54.9616067Z",
-    "stale": false
+    "stale": true
   },
   "providers": [
     {
       "name": "MidMarket",
-      "status": "ok",
-      "message": null
+      "status": "stale",
+      "message": "FileNotFoundException: Bangladesh Bank snapshot not found; the bb-snapshot step probably failed (showing last good quote from 2026-12-10 17:48 UTC)"
     },
     {
       "name": "AlMulla",
@@ -38,19 +38,19 @@
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
       "fetchedAt": "2026-12-10T17:48:54.9616067Z",
-      "stale": false
+      "stale": true
     },
     {
       "provider": "AlMulla",
       "corridor": "kwd-bdt",
       "sendCurrency": "KWD",
       "sendAmount": 100,
-      "rate": 402.649920,
+      "rate": 403.014549,
       "fee": 1.250,
-      "receiveAmount": 39761.68,
+      "receiveAmount": 39797.69,
       "deliveryMethod": "Bank deposit",
-      "speed": "Within 4 days",
-      "fetchedAt": "2026-12-10T17:49:12.5021916Z",
+      "speed": "Within 3 days",
+      "fetchedAt": "2026-12-11T19:07:54.2767666Z",
       "stale": false
     },
     {
@@ -58,12 +58,12 @@
       "corridor": "kwd-bdt",
       "sendCurrency": "KWD",
       "sendAmount": 200,
-      "rate": 402.649920,
+      "rate": 403.014549,
       "fee": 1.250,
-      "receiveAmount": 80026.67,
+      "receiveAmount": 80099.14,
       "deliveryMethod": "Bank deposit",
-      "speed": "Within 4 days",
-      "fetchedAt": "2026-12-10T17:49:16.7247511Z",
+      "speed": "Within 3 days",
+      "fetchedAt": "2026-12-11T19:07:58.579487Z",
       "stale": false
     },
     {
@@ -77,7 +77,7 @@
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
       "fetchedAt": "2026-12-10T17:48:54.9616067Z",
-      "stale": false
+      "stale": true
     }
   ],
   "postedRateProviders": [
@@ -97,8 +97,8 @@
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
-      "publishedAt": "2026-12-10T16:46:27.2937Z",
-      "fetchedAt": "2026-12-10T17:49:10.4848154Z",
+      "publishedAt": "2026-12-11T12:04:04.8312Z",
+      "fetchedAt": "2026-12-11T19:07:52.1828369Z",
       "stale": false
     }
   ]

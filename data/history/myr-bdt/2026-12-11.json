@@ -1,0 +1,54 @@
+{
+  "corridor": "myr-bdt",
+  "sendCurrency": "MYR",
+  "receiveCurrency": "BDT",
+  "generatedAt": "2026-12-11T19:07:51.0648317Z",
+  "midMarket": {
+    "rate": 30.0846,
+    "usdBdt": 124.7400,
+    "usdBdtDate": "2026-12-10",
+    "usdBdtSource": "Bangladesh Bank (USD/BDT weighted average rate)",
+    "sendPerUsd": 4.14631003,
+    "crossRateDate": "2026-12-10",
+    "crossRateSource": "fawazahmed0/currency-api",
+    "fetchedAt": "2026-12-10T17:48:54.9616067Z",
+    "stale": true
+  },
+  "providers": [
+    {
+      "name": "MidMarket",
+      "status": "stale",
+      "message": "FileNotFoundException: Bangladesh Bank snapshot not found; the bb-snapshot step probably failed (showing last good quote from 2026-12-10 17:48 UTC)"
+    }
+  ],
+  "quotes": [
+    {
+      "provider": "MidMarket",
+      "corridor": "myr-bdt",
+      "sendCurrency": "MYR",
+      "sendAmount": 1000,
+      "rate": 30.0846,
+      "fee": 0,
+      "receiveAmount": 30084.60,
+      "deliveryMethod": "Not applicable",
+      "speed": "Not applicable",
+      "fetchedAt": "2026-12-10T17:48:54.9616067Z",
+      "stale": true
+    },
+    {
+      "provider": "MidMarket",
+      "corridor": "myr-bdt",
+      "sendCurrency": "MYR",
+      "sendAmount": 2000,
+      "rate": 30.0846,
+      "fee": 0,
+      "receiveAmount": 60169.20,
+      "deliveryMethod": "Not applicable",
+      "speed": "Not applicable",
+      "fetchedAt": "2026-12-10T17:48:54.9616067Z",
+      "stale": true
+    }
+  ],
+  "postedRateProviders": [],
+  "postedRates": []
+}

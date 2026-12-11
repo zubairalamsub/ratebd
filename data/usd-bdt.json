@@ -2,7 +2,7 @@
   "corridor": "usd-bdt",
   "sendCurrency": "USD",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-10T17:49:09.3673719Z",
+  "generatedAt": "2026-12-11T19:07:51.0639813Z",
   "midMarket": {
     "rate": 124.7400,
     "usdBdt": 124.7400,
@@ -12,13 +12,13 @@
     "crossRateDate": "2026-12-10",
     "crossRateSource": "fawazahmed0/currency-api",
     "fetchedAt": "2026-12-10T17:48:54.9616067Z",
-    "stale": false
+    "stale": true
   },
   "providers": [
     {
       "name": "MidMarket",
-      "status": "ok",
-      "message": null
+      "status": "stale",
+      "message": "FileNotFoundException: Bangladesh Bank snapshot not found; the bb-snapshot step probably failed (showing last good quote from 2026-12-10 17:48 UTC)"
     },
     {
       "name": "BAExpress",
@@ -38,7 +38,7 @@
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
       "fetchedAt": "2026-12-10T17:48:54.9616067Z",
-      "stale": false
+      "stale": true
     },
     {
       "provider": "BAExpress",
@@ -50,7 +50,7 @@
       "receiveAmount": 62001.00,
       "deliveryMethod": "Not specified",
       "speed": "Not specified",
-      "fetchedAt": "2026-12-10T17:49:07.2767407Z",
+      "fetchedAt": "2026-12-11T19:07:48.9686362Z",
       "stale": false
     },
     {
@@ -64,7 +64,7 @@
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
       "fetchedAt": "2026-12-10T17:48:54.9616067Z",
-      "stale": false
+      "stale": true
     },
     {
       "provider": "BAExpress",
@@ -76,7 +76,7 @@
       "receiveAmount": 124002.00,
       "deliveryMethod": "Not specified",
       "speed": "Not specified",
-      "fetchedAt": "2026-12-10T17:49:09.3671826Z",
+      "fetchedAt": "2026-12-11T19:07:51.0637847Z",
       "stale": false
     }
   ],
@@ -98,7 +98,7 @@
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T17:49:07.2978241Z",
+      "fetchedAt": "2026-12-11T19:07:48.5369371Z",
       "stale": false
     }
   ]

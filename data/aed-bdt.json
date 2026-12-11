@@ -2,7 +2,7 @@
   "corridor": "aed-bdt",
   "sendCurrency": "AED",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-10T17:49:06.8642427Z",
+  "generatedAt": "2026-12-11T19:07:48.1368842Z",
   "midMarket": {
     "rate": 33.9660,
     "usdBdt": 124.7400,
@@ -12,13 +12,13 @@
     "crossRateDate": "2026-12-10",
     "crossRateSource": "fawazahmed0/currency-api",
     "fetchedAt": "2026-12-10T17:48:54.9616067Z",
-    "stale": false
+    "stale": true
   },
   "providers": [
     {
       "name": "MidMarket",
-      "status": "ok",
-      "message": null
+      "status": "stale",
+      "message": "FileNotFoundException: Bangladesh Bank snapshot not found; the bb-snapshot step probably failed (showing last good quote from 2026-12-10 17:48 UTC)"
     }
   ],
   "quotes": [
@@ -33,7 +33,7 @@
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
       "fetchedAt": "2026-12-10T17:48:54.9616067Z",
-      "stale": false
+      "stale": true
     },
     {
       "provider": "MidMarket",
@@ -46,7 +46,7 @@
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
       "fetchedAt": "2026-12-10T17:48:54.9616067Z",
-      "stale": false
+      "stale": true
     }
   ],
   "postedRateProviders": [
@@ -67,8 +67,8 @@
     },
     {
       "name": "HadiExpress",
-      "status": "ok",
-      "message": null
+      "status": "stale",
+      "message": "HttpRequestException: Response status code does not indicate success: 403 (Forbidden). (showing last good rate from 2026-12-10 17:48 UTC)"
     },
     {
       "name": "AhaliaExchange",
@@ -86,8 +86,8 @@
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
-      "publishedAt": "2026-12-10T10:19:00Z",
-      "fetchedAt": "2026-12-10T17:48:55.7814744Z",
+      "publishedAt": "2026-12-11T10:11:00Z",
+      "fetchedAt": "2026-12-11T19:07:39.9063526Z",
       "stale": false
     },
     {
@@ -99,8 +99,8 @@
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
-      "publishedAt": "2026-12-10T17:28:00Z",
-      "fetchedAt": "2026-12-10T17:49:06.8374474Z",
+      "publishedAt": "2026-12-11T18:59:00Z",
+      "fetchedAt": "2026-12-11T19:07:48.109445Z",
       "stale": false
     },
     {
@@ -126,7 +126,7 @@
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T17:48:55.073852Z",
+      "fetchedAt": "2026-12-11T19:07:39.1878766Z",
       "stale": false
     },
     {
@@ -140,7 +140,7 @@
       "feeNote": null,
       "publishedAt": null,
       "fetchedAt": "2026-12-10T17:48:56.7220659Z",
-      "stale": false
+      "stale": true
     }
   ]
 }
