@@ -2,16 +2,16 @@
   "corridor": "qar-bdt",
   "sendCurrency": "QAR",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-12T17:50:14.7620915Z",
+  "generatedAt": "2026-12-13T17:08:57.3326038Z",
   "midMarket": {
-    "rate": 34.2692,
-    "usdBdt": 124.7400,
-    "usdBdtDate": "2026-12-10",
+    "rate": 34.2720,
+    "usdBdt": 124.7500,
+    "usdBdtDate": "2026-12-13",
     "usdBdtSource": "Bangladesh Bank (USD/BDT weighted average rate)",
     "sendPerUsd": 3.64,
-    "crossRateDate": "2026-12-11",
+    "crossRateDate": "2026-12-12",
     "crossRateSource": "fawazahmed0/currency-api",
-    "fetchedAt": "2026-12-12T17:48:58.482627Z",
+    "fetchedAt": "2026-12-13T17:07:30.7134928Z",
     "stale": false
   },
   "providers": [
@@ -27,12 +27,12 @@
       "corridor": "qar-bdt",
       "sendCurrency": "QAR",
       "sendAmount": 1000,
-      "rate": 34.2692,
+      "rate": 34.2720,
       "fee": 0,
-      "receiveAmount": 34269.20,
+      "receiveAmount": 34272.00,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-12T17:48:58.482627Z",
+      "fetchedAt": "2026-12-13T17:07:30.7134928Z",
       "stale": false
     },
     {
@@ -40,12 +40,12 @@
       "corridor": "qar-bdt",
       "sendCurrency": "QAR",
       "sendAmount": 2000,
-      "rate": 34.2692,
+      "rate": 34.2720,
       "fee": 0,
-      "receiveAmount": 68538.40,
+      "receiveAmount": 68544.00,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-12T17:48:58.482627Z",
+      "fetchedAt": "2026-12-13T17:07:30.7134928Z",
       "stale": false
     }
   ],
@@ -85,7 +85,7 @@
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2026-12-12T17:49:14.9876301Z",
+      "fetchedAt": "2026-12-13T17:07:57.729748Z",
       "stale": false
     }
   ]
