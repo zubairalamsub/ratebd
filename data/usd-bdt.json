@@ -2,16 +2,16 @@
   "corridor": "usd-bdt",
   "sendCurrency": "USD",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-13T17:07:42.9306978Z",
+  "generatedAt": "2026-12-14T18:41:01.587194Z",
   "midMarket": {
     "rate": 124.7500,
     "usdBdt": 124.7500,
-    "usdBdtDate": "2026-12-13",
+    "usdBdtDate": "2026-12-14",
     "usdBdtSource": "Bangladesh Bank (USD/BDT weighted average rate)",
     "sendPerUsd": 1,
-    "crossRateDate": "2026-12-12",
+    "crossRateDate": "2026-12-14",
     "crossRateSource": "fawazahmed0/currency-api",
-    "fetchedAt": "2026-12-13T17:07:30.7134928Z",
+    "fetchedAt": "2026-12-14T18:40:51.4644256Z",
     "stale": false
   },
   "providers": [
@@ -37,7 +37,7 @@
       "receiveAmount": 62375.00,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-13T17:07:30.7134928Z",
+      "fetchedAt": "2026-12-14T18:40:51.4644256Z",
       "stale": false
     },
     {
@@ -50,7 +50,7 @@
       "receiveAmount": 62001.00,
       "deliveryMethod": "Not specified",
       "speed": "Not specified",
-      "fetchedAt": "2026-12-13T17:07:40.8426315Z",
+      "fetchedAt": "2026-12-14T18:40:59.5348519Z",
       "stale": false
     },
     {
@@ -63,7 +63,7 @@
       "receiveAmount": 124750.00,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-13T17:07:30.7134928Z",
+      "fetchedAt": "2026-12-14T18:40:51.4644256Z",
       "stale": false
     },
     {
@@ -76,7 +76,7 @@
       "receiveAmount": 124002.00,
       "deliveryMethod": "Not specified",
       "speed": "Not specified",
-      "fetchedAt": "2026-12-13T17:07:42.9304491Z",
+      "fetchedAt": "2026-12-14T18:41:01.5869583Z",
       "stale": false
     }
   ],
@@ -98,7 +98,7 @@
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2026-12-13T17:07:40.4841063Z",
+      "fetchedAt": "2026-12-14T18:40:59.3470715Z",
       "stale": false
     }
   ]
