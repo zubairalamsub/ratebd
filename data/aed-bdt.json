@@ -2,16 +2,16 @@
   "corridor": "aed-bdt",
   "sendCurrency": "AED",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-14T18:40:59.2686509Z",
+  "generatedAt": "2026-12-15T22:45:00.8816788Z",
   "midMarket": {
     "rate": 33.9687,
     "usdBdt": 124.7500,
-    "usdBdtDate": "2026-12-14",
+    "usdBdtDate": "2026-12-15",
     "usdBdtSource": "Bangladesh Bank (USD/BDT weighted average rate)",
     "sendPerUsd": 3.6725,
     "crossRateDate": "2026-12-14",
     "crossRateSource": "fawazahmed0/currency-api",
-    "fetchedAt": "2026-12-14T18:40:51.4644256Z",
+    "fetchedAt": "2026-12-15T22:44:51.8847528Z",
     "stale": false
   },
   "providers": [
@@ -32,7 +32,7 @@
       "receiveAmount": 16984.35,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-14T18:40:51.4644256Z",
+      "fetchedAt": "2026-12-15T22:44:51.8847528Z",
       "stale": false
     },
     {
@@ -45,7 +45,7 @@
       "receiveAmount": 33968.70,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-14T18:40:51.4644256Z",
+      "fetchedAt": "2026-12-15T22:44:51.8847528Z",
       "stale": false
     }
   ],
@@ -86,8 +86,21 @@
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
-      "publishedAt": "2026-12-14T10:18:00Z",
-      "fetchedAt": "2026-12-14T18:40:52.5248304Z",
+      "publishedAt": "2026-12-15T10:34:00Z",
+      "fetchedAt": "2026-12-15T22:44:52.7360234Z",
+      "stale": false
+    },
+    {
+      "provider": "LariExchange",
+      "corridor": "aed-bdt",
+      "sendCurrency": "AED",
+      "rate": 33.95,
+      "deliveryMethod": "Not specified",
+      "speed": "Not specified",
+      "partner": null,
+      "feeNote": null,
+      "publishedAt": "2026-12-15T22:43:00Z",
+      "fetchedAt": "2026-12-15T22:45:00.8531029Z",
       "stale": false
     },
     {
@@ -104,19 +117,6 @@
       "stale": true
     },
     {
-      "provider": "LariExchange",
-      "corridor": "aed-bdt",
-      "sendCurrency": "AED",
-      "rate": 33.90,
-      "deliveryMethod": "Not specified",
-      "speed": "Not specified",
-      "partner": null,
-      "feeNote": null,
-      "publishedAt": "2026-12-14T18:41:00Z",
-      "fetchedAt": "2026-12-14T18:40:59.2400632Z",
-      "stale": false
-    },
-    {
       "provider": "AhaliaExchange",
       "corridor": "aed-bdt",
       "sendCurrency": "AED",
@@ -126,7 +126,7 @@
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T18:40:51.5510557Z",
+      "fetchedAt": "2026-12-15T22:44:51.9971357Z",
       "stale": false
     },
     {
@@ -139,7 +139,7 @@
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T18:40:53.1942503Z",
+      "fetchedAt": "2026-12-15T22:44:53.8451585Z",
       "stale": false
     }
   ]
