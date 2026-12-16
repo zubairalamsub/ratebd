@@ -2,16 +2,16 @@
   "corridor": "aed-bdt",
   "sendCurrency": "AED",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-15T22:45:00.8816788Z",
+  "generatedAt": "2026-12-16T14:00:07.9728285Z",
   "midMarket": {
     "rate": 33.9687,
     "usdBdt": 124.7500,
     "usdBdtDate": "2026-12-15",
     "usdBdtSource": "Bangladesh Bank (USD/BDT weighted average rate)",
     "sendPerUsd": 3.6725,
-    "crossRateDate": "2026-12-14",
+    "crossRateDate": "2026-12-15",
     "crossRateSource": "fawazahmed0/currency-api",
-    "fetchedAt": "2026-12-15T22:44:51.8847528Z",
+    "fetchedAt": "2026-12-16T14:00:01.123757Z",
     "stale": false
   },
   "providers": [
@@ -32,7 +32,7 @@
       "receiveAmount": 16984.35,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-15T22:44:51.8847528Z",
+      "fetchedAt": "2026-12-16T14:00:01.123757Z",
       "stale": false
     },
     {
@@ -45,7 +45,7 @@
       "receiveAmount": 33968.70,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-15T22:44:51.8847528Z",
+      "fetchedAt": "2026-12-16T14:00:01.123757Z",
       "stale": false
     }
   ],
@@ -81,13 +81,13 @@
       "provider": "OrientExchange",
       "corridor": "aed-bdt",
       "sendCurrency": "AED",
-      "rate": 33.9900,
+      "rate": 34.0100,
       "deliveryMethod": "Not specified",
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
-      "publishedAt": "2026-12-15T10:34:00Z",
-      "fetchedAt": "2026-12-15T22:44:52.7360234Z",
+      "publishedAt": "2026-12-16T10:13:00Z",
+      "fetchedAt": "2026-12-16T14:00:02.1630258Z",
       "stale": false
     },
     {
@@ -99,8 +99,8 @@
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
-      "publishedAt": "2026-12-15T22:43:00Z",
-      "fetchedAt": "2026-12-15T22:45:00.8531029Z",
+      "publishedAt": "2026-12-16T13:56:00Z",
+      "fetchedAt": "2026-12-16T14:00:07.9425335Z",
       "stale": false
     },
     {
@@ -126,7 +126,7 @@
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2026-12-15T22:44:51.9971357Z",
+      "fetchedAt": "2026-12-16T14:00:01.2925314Z",
       "stale": false
     },
     {
@@ -139,7 +139,7 @@
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2026-12-15T22:44:53.8451585Z",
+      "fetchedAt": "2026-12-16T14:00:02.9546125Z",
       "stale": false
     }
   ]
