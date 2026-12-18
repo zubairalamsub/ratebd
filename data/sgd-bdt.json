@@ -2,16 +2,16 @@
   "corridor": "sgd-bdt",
   "sendCurrency": "SGD",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-17T09:21:28.5960184Z",
+  "generatedAt": "2026-12-18T09:13:58.9659603Z",
   "midMarket": {
-    "rate": 95.6616,
+    "rate": 95.6143,
     "usdBdt": 124.7000,
     "usdBdtDate": "2026-12-17",
     "usdBdtSource": "Bangladesh Bank (USD/BDT weighted average rate)",
-    "sendPerUsd": 1.30355274,
-    "crossRateDate": "2026-12-16",
+    "sendPerUsd": 1.30419863,
+    "crossRateDate": "2026-12-17",
     "crossRateSource": "fawazahmed0/currency-api",
-    "fetchedAt": "2026-12-17T09:21:19.6782452Z",
+    "fetchedAt": "2026-12-18T09:13:50.2189744Z",
     "stale": false
   },
   "providers": [
@@ -27,12 +27,12 @@
       "corridor": "sgd-bdt",
       "sendCurrency": "SGD",
       "sendAmount": 500,
-      "rate": 95.6616,
+      "rate": 95.6143,
       "fee": 0,
-      "receiveAmount": 47830.80,
+      "receiveAmount": 47807.15,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-17T09:21:19.6782452Z",
+      "fetchedAt": "2026-12-18T09:13:50.2189744Z",
       "stale": false
     },
     {
@@ -40,12 +40,12 @@
       "corridor": "sgd-bdt",
       "sendCurrency": "SGD",
       "sendAmount": 1000,
-      "rate": 95.6616,
+      "rate": 95.6143,
       "fee": 0,
-      "receiveAmount": 95661.60,
+      "receiveAmount": 95614.30,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-17T09:21:19.6782452Z",
+      "fetchedAt": "2026-12-18T09:13:50.2189744Z",
       "stale": false
     }
   ],
