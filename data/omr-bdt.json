@@ -2,16 +2,16 @@
   "corridor": "omr-bdt",
   "sendCurrency": "OMR",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-18T09:15:08.32101Z",
+  "generatedAt": "2026-12-19T08:58:39.416067Z",
   "midMarket": {
-    "rate": 324.0072,
+    "rate": 324.5411,
     "usdBdt": 124.7000,
     "usdBdtDate": "2026-12-17",
     "usdBdtSource": "Bangladesh Bank (USD/BDT weighted average rate)",
-    "sendPerUsd": 0.38486799,
-    "crossRateDate": "2026-12-17",
+    "sendPerUsd": 0.38423487,
+    "crossRateDate": "2026-12-18",
     "crossRateSource": "fawazahmed0/currency-api",
-    "fetchedAt": "2026-12-18T09:13:50.2189744Z",
+    "fetchedAt": "2026-12-19T08:56:54.220657Z",
     "stale": false
   },
   "providers": [
@@ -27,12 +27,12 @@
       "corridor": "omr-bdt",
       "sendCurrency": "OMR",
       "sendAmount": 100,
-      "rate": 324.0072,
+      "rate": 324.5411,
       "fee": 0,
-      "receiveAmount": 32400.72,
+      "receiveAmount": 32454.11,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-18T09:13:50.2189744Z",
+      "fetchedAt": "2026-12-19T08:56:54.220657Z",
       "stale": false
     },
     {
@@ -40,12 +40,12 @@
       "corridor": "omr-bdt",
       "sendCurrency": "OMR",
       "sendAmount": 200,
-      "rate": 324.0072,
+      "rate": 324.5411,
       "fee": 0,
-      "receiveAmount": 64801.44,
+      "receiveAmount": 64908.22,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-18T09:13:50.2189744Z",
+      "fetchedAt": "2026-12-19T08:56:54.220657Z",
       "stale": false
     }
   ],
@@ -71,8 +71,8 @@
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
-      "publishedAt": "2026-12-17T20:00:00Z",
-      "fetchedAt": "2026-12-18T09:15:08.3129836Z",
+      "publishedAt": "2026-12-18T20:00:00Z",
+      "fetchedAt": "2026-12-19T08:58:39.4136809Z",
       "stale": false
     },
     {
@@ -85,7 +85,7 @@
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2026-12-18T09:15:07.8127595Z",
+      "fetchedAt": "2026-12-19T08:58:38.9349111Z",
       "stale": false
     }
   ]

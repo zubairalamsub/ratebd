@@ -2,16 +2,16 @@
   "corridor": "aed-bdt",
   "sendCurrency": "AED",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-18T09:13:56.1644081Z",
+  "generatedAt": "2026-12-19T08:57:27.1071527Z",
   "midMarket": {
-    "rate": 33.9551,
+    "rate": 33.9550,
     "usdBdt": 124.7000,
     "usdBdtDate": "2026-12-17",
     "usdBdtSource": "Bangladesh Bank (USD/BDT weighted average rate)",
-    "sendPerUsd": 3.6725,
-    "crossRateDate": "2026-12-17",
+    "sendPerUsd": 3.67250377,
+    "crossRateDate": "2026-12-18",
     "crossRateSource": "fawazahmed0/currency-api",
-    "fetchedAt": "2026-12-18T09:13:50.2189744Z",
+    "fetchedAt": "2026-12-19T08:56:54.220657Z",
     "stale": false
   },
   "providers": [
@@ -27,12 +27,12 @@
       "corridor": "aed-bdt",
       "sendCurrency": "AED",
       "sendAmount": 500,
-      "rate": 33.9551,
+      "rate": 33.9550,
       "fee": 0,
-      "receiveAmount": 16977.55,
+      "receiveAmount": 16977.50,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-18T09:13:50.2189744Z",
+      "fetchedAt": "2026-12-19T08:56:54.220657Z",
       "stale": false
     },
     {
@@ -40,12 +40,12 @@
       "corridor": "aed-bdt",
       "sendCurrency": "AED",
       "sendAmount": 1000,
-      "rate": 33.9551,
+      "rate": 33.9550,
       "fee": 0,
-      "receiveAmount": 33955.10,
+      "receiveAmount": 33955.00,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-18T09:13:50.2189744Z",
+      "fetchedAt": "2026-12-19T08:56:54.220657Z",
       "stale": false
     }
   ],
@@ -86,8 +86,8 @@
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
-      "publishedAt": "2026-12-18T05:38:00Z",
-      "fetchedAt": "2026-12-18T09:13:50.7689564Z",
+      "publishedAt": "2026-12-19T04:40:00Z",
+      "fetchedAt": "2026-12-19T08:56:55.1431603Z",
       "stale": false
     },
     {
@@ -99,8 +99,8 @@
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
-      "publishedAt": "2026-12-18T08:46:00Z",
-      "fetchedAt": "2026-12-18T09:13:56.1352779Z",
+      "publishedAt": "2026-12-19T08:44:00Z",
+      "fetchedAt": "2026-12-19T08:57:27.0700978Z",
       "stale": false
     },
     {
@@ -126,7 +126,7 @@
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2026-12-18T09:13:50.3021731Z",
+      "fetchedAt": "2026-12-19T08:56:54.355382Z",
       "stale": false
     },
     {
@@ -139,7 +139,7 @@
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2026-12-18T09:13:51.6787286Z",
+      "fetchedAt": "2026-12-19T08:56:55.9180494Z",
       "stale": false
     }
   ]
