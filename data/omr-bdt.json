@@ -2,7 +2,7 @@
   "corridor": "omr-bdt",
   "sendCurrency": "OMR",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-20T09:07:08.1736502Z",
+  "generatedAt": "2026-12-21T10:13:36.8556936Z",
   "midMarket": {
     "rate": 324.5411,
     "usdBdt": 124.7000,
@@ -57,8 +57,8 @@
     },
     {
       "name": "PKExchange",
-      "status": "stale",
-      "message": "TimeoutRejectedException: The operation didn\u0027t complete within the allowed timeout of \u002700:01:00\u0027. (showing last good rate from 2026-12-19 08:58 UTC)"
+      "status": "ok",
+      "message": null
     }
   ],
   "postedRates": [
@@ -71,9 +71,9 @@
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
-      "publishedAt": "2026-12-18T20:00:00Z",
-      "fetchedAt": "2026-12-19T08:58:39.4136809Z",
-      "stale": true
+      "publishedAt": "2026-12-20T20:00:00Z",
+      "fetchedAt": "2026-12-21T10:13:36.8540857Z",
+      "stale": false
     },
     {
       "provider": "Unimoni",
@@ -85,7 +85,7 @@
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2026-12-20T09:06:22.9006767Z",
+      "fetchedAt": "2026-12-21T10:13:36.6622481Z",
       "stale": false
     }
   ]
