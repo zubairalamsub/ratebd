@@ -2,7 +2,7 @@
   "corridor": "kwd-bdt",
   "sendCurrency": "KWD",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-21T10:12:35.0995044Z",
+  "generatedAt": "2026-12-22T09:54:25.6690065Z",
   "midMarket": {
     "rate": 403.3644,
     "usdBdt": 124.7000,
@@ -50,7 +50,7 @@
       "receiveAmount": 39748.03,
       "deliveryMethod": "Bank deposit",
       "speed": "Within 1 day",
-      "fetchedAt": "2026-12-21T10:12:30.4578817Z",
+      "fetchedAt": "2026-12-22T09:54:21.1055015Z",
       "stale": false
     },
     {
@@ -76,7 +76,7 @@
       "receiveAmount": 79999.20,
       "deliveryMethod": "Bank deposit",
       "speed": "Within 1 day",
-      "fetchedAt": "2026-12-21T10:12:35.0991399Z",
+      "fetchedAt": "2026-12-22T09:54:25.6685686Z",
       "stale": false
     }
   ],
@@ -92,13 +92,13 @@
       "provider": "Aman",
       "corridor": "kwd-bdt",
       "sendCurrency": "KWD",
-      "rate": 402.4696,
+      "rate": 402.5814,
       "deliveryMethod": "Not specified",
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
-      "publishedAt": "2026-12-21T05:40:50.8134Z",
-      "fetchedAt": "2026-12-21T10:12:27.7511141Z",
+      "publishedAt": "2026-12-22T05:16:57.4787Z",
+      "fetchedAt": "2026-12-22T09:54:18.8910917Z",
       "stale": false
     }
   ]

@@ -2,7 +2,7 @@
   "corridor": "qar-bdt",
   "sendCurrency": "QAR",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-21T10:13:35.1001597Z",
+  "generatedAt": "2026-12-22T09:55:25.6712511Z",
   "midMarket": {
     "rate": 34.4134,
     "usdBdt": 124.7000,
@@ -85,7 +85,7 @@
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2026-12-21T10:12:35.4968757Z",
+      "fetchedAt": "2026-12-22T09:54:25.9767985Z",
       "stale": false
     }
   ]

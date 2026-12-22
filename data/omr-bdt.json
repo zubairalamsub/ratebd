@@ -2,7 +2,7 @@
   "corridor": "omr-bdt",
   "sendCurrency": "OMR",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-21T10:13:36.8556936Z",
+  "generatedAt": "2026-12-22T09:55:27.4264857Z",
   "midMarket": {
     "rate": 324.5411,
     "usdBdt": 124.7000,
@@ -71,8 +71,8 @@
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
-      "publishedAt": "2026-12-20T20:00:00Z",
-      "fetchedAt": "2026-12-21T10:13:36.8540857Z",
+      "publishedAt": "2026-12-21T20:00:00Z",
+      "fetchedAt": "2026-12-22T09:55:27.4174201Z",
       "stale": false
     },
     {
@@ -85,7 +85,7 @@
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2026-12-21T10:13:36.6622481Z",
+      "fetchedAt": "2026-12-22T09:55:27.0388038Z",
       "stale": false
     }
   ]

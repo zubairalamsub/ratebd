@@ -2,7 +2,7 @@
   "corridor": "aed-bdt",
   "sendCurrency": "AED",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-21T10:12:16.594003Z",
+  "generatedAt": "2026-12-22T09:54:15.7909476Z",
   "midMarket": {
     "rate": 33.9550,
     "usdBdt": 124.7000,
@@ -81,26 +81,26 @@
       "provider": "OrientExchange",
       "corridor": "aed-bdt",
       "sendCurrency": "AED",
-      "rate": 34.0501,
+      "rate": 34.1100,
       "deliveryMethod": "Not specified",
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
-      "publishedAt": "2026-12-21T05:40:00Z",
-      "fetchedAt": "2026-12-21T10:11:16.3554889Z",
+      "publishedAt": "2026-12-22T05:17:00Z",
+      "fetchedAt": "2026-12-22T09:54:11.1377184Z",
       "stale": false
     },
     {
       "provider": "LariExchange",
       "corridor": "aed-bdt",
       "sendCurrency": "AED",
-      "rate": 33.95,
+      "rate": 34.10,
       "deliveryMethod": "Not specified",
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
-      "publishedAt": "2026-12-21T09:58:00Z",
-      "fetchedAt": "2026-12-21T10:12:16.2574341Z",
+      "publishedAt": "2026-12-22T09:42:00Z",
+      "fetchedAt": "2026-12-22T09:54:15.7506604Z",
       "stale": false
     },
     {
@@ -126,7 +126,7 @@
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2026-12-21T10:11:16.2231704Z",
+      "fetchedAt": "2026-12-22T09:54:10.5968815Z",
       "stale": false
     },
     {
@@ -139,7 +139,7 @@
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2026-12-21T10:11:17.028388Z",
+      "fetchedAt": "2026-12-22T09:54:11.2597964Z",
       "stale": false
     }
   ]
