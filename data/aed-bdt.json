@@ -2,23 +2,23 @@
   "corridor": "aed-bdt",
   "sendCurrency": "AED",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-22T09:54:15.7909476Z",
+  "generatedAt": "2026-12-23T09:39:45.6181757Z",
   "midMarket": {
-    "rate": 33.9550,
-    "usdBdt": 124.7000,
-    "usdBdtDate": "2026-12-17",
+    "rate": 34.0313,
+    "usdBdt": 124.9800,
+    "usdBdtDate": "2026-12-23",
     "usdBdtSource": "Bangladesh Bank (USD/BDT weighted average rate)",
-    "sendPerUsd": 3.67250377,
-    "crossRateDate": "2026-12-18",
+    "sendPerUsd": 3.6725,
+    "crossRateDate": "2026-12-22",
     "crossRateSource": "fawazahmed0/currency-api",
-    "fetchedAt": "2026-12-19T08:56:54.220657Z",
-    "stale": true
+    "fetchedAt": "2026-12-23T09:39:38.9532105Z",
+    "stale": false
   },
   "providers": [
     {
       "name": "MidMarket",
-      "status": "stale",
-      "message": "FileNotFoundException: Bangladesh Bank snapshot not found; the bb-snapshot step probably failed (showing last good quote from 2026-12-19 08:56 UTC)"
+      "status": "ok",
+      "message": null
     }
   ],
   "quotes": [
@@ -27,26 +27,26 @@
       "corridor": "aed-bdt",
       "sendCurrency": "AED",
       "sendAmount": 500,
-      "rate": 33.9550,
+      "rate": 34.0313,
       "fee": 0,
-      "receiveAmount": 16977.50,
+      "receiveAmount": 17015.65,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-19T08:56:54.220657Z",
-      "stale": true
+      "fetchedAt": "2026-12-23T09:39:38.9532105Z",
+      "stale": false
     },
     {
       "provider": "MidMarket",
       "corridor": "aed-bdt",
       "sendCurrency": "AED",
       "sendAmount": 1000,
-      "rate": 33.9550,
+      "rate": 34.0313,
       "fee": 0,
-      "receiveAmount": 33955.00,
+      "receiveAmount": 34031.30,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-19T08:56:54.220657Z",
-      "stale": true
+      "fetchedAt": "2026-12-23T09:39:38.9532105Z",
+      "stale": false
     }
   ],
   "postedRateProviders": [
@@ -67,8 +67,8 @@
     },
     {
       "name": "HadiExpress",
-      "status": "ok",
-      "message": null
+      "status": "stale",
+      "message": "HttpRequestException: Response status code does not indicate success: 403 (Forbidden). (showing last good rate from 2026-12-22 09:54 UTC)"
     },
     {
       "name": "AhaliaExchange",
@@ -78,6 +78,19 @@
   ],
   "postedRates": [
     {
+      "provider": "LariExchange",
+      "corridor": "aed-bdt",
+      "sendCurrency": "AED",
+      "rate": 34.12,
+      "deliveryMethod": "Not specified",
+      "speed": "Not specified",
+      "partner": null,
+      "feeNote": null,
+      "publishedAt": "2026-12-23T09:33:00Z",
+      "fetchedAt": "2026-12-23T09:39:45.5882854Z",
+      "stale": false
+    },
+    {
       "provider": "OrientExchange",
       "corridor": "aed-bdt",
       "sendCurrency": "AED",
@@ -86,21 +99,8 @@
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
-      "publishedAt": "2026-12-22T05:17:00Z",
-      "fetchedAt": "2026-12-22T09:54:11.1377184Z",
-      "stale": false
-    },
-    {
-      "provider": "LariExchange",
-      "corridor": "aed-bdt",
-      "sendCurrency": "AED",
-      "rate": 34.10,
-      "deliveryMethod": "Not specified",
-      "speed": "Not specified",
-      "partner": null,
-      "feeNote": null,
-      "publishedAt": "2026-12-22T09:42:00Z",
-      "fetchedAt": "2026-12-22T09:54:15.7506604Z",
+      "publishedAt": "2026-12-23T05:47:00Z",
+      "fetchedAt": "2026-12-23T09:39:40.1432285Z",
       "stale": false
     },
     {
@@ -126,7 +126,7 @@
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2026-12-22T09:54:10.5968815Z",
+      "fetchedAt": "2026-12-23T09:39:38.9959834Z",
       "stale": false
     },
     {
@@ -140,7 +140,7 @@
       "feeNote": null,
       "publishedAt": null,
       "fetchedAt": "2026-12-22T09:54:11.2597964Z",
-      "stale": false
+      "stale": true
     }
   ]
 }

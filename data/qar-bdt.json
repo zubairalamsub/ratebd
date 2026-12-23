@@ -2,23 +2,23 @@
   "corridor": "qar-bdt",
   "sendCurrency": "QAR",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-22T09:55:25.6712511Z",
+  "generatedAt": "2026-12-23T09:40:55.6202929Z",
   "midMarket": {
-    "rate": 34.4134,
-    "usdBdt": 124.7000,
-    "usdBdtDate": "2026-12-17",
+    "rate": 34.3352,
+    "usdBdt": 124.9800,
+    "usdBdtDate": "2026-12-23",
     "usdBdtSource": "Bangladesh Bank (USD/BDT weighted average rate)",
-    "sendPerUsd": 3.62358636,
-    "crossRateDate": "2026-12-18",
+    "sendPerUsd": 3.64,
+    "crossRateDate": "2026-12-22",
     "crossRateSource": "fawazahmed0/currency-api",
-    "fetchedAt": "2026-12-19T08:56:54.220657Z",
-    "stale": true
+    "fetchedAt": "2026-12-23T09:39:38.9532105Z",
+    "stale": false
   },
   "providers": [
     {
       "name": "MidMarket",
-      "status": "stale",
-      "message": "FileNotFoundException: Bangladesh Bank snapshot not found; the bb-snapshot step probably failed (showing last good quote from 2026-12-19 08:56 UTC)"
+      "status": "ok",
+      "message": null
     }
   ],
   "quotes": [
@@ -27,26 +27,26 @@
       "corridor": "qar-bdt",
       "sendCurrency": "QAR",
       "sendAmount": 1000,
-      "rate": 34.4134,
+      "rate": 34.3352,
       "fee": 0,
-      "receiveAmount": 34413.40,
+      "receiveAmount": 34335.20,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-19T08:56:54.220657Z",
-      "stale": true
+      "fetchedAt": "2026-12-23T09:39:38.9532105Z",
+      "stale": false
     },
     {
       "provider": "MidMarket",
       "corridor": "qar-bdt",
       "sendCurrency": "QAR",
       "sendAmount": 2000,
-      "rate": 34.4134,
+      "rate": 34.3352,
       "fee": 0,
-      "receiveAmount": 68826.80,
+      "receiveAmount": 68670.40,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-19T08:56:54.220657Z",
-      "stale": true
+      "fetchedAt": "2026-12-23T09:39:38.9532105Z",
+      "stale": false
     }
   ],
   "postedRateProviders": [
@@ -63,6 +63,19 @@
   ],
   "postedRates": [
     {
+      "provider": "AlMirqab",
+      "corridor": "qar-bdt",
+      "sendCurrency": "QAR",
+      "rate": 34.40,
+      "deliveryMethod": "Bank deposit",
+      "speed": "Not specified",
+      "partner": null,
+      "feeNote": null,
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T09:39:55.8519491Z",
+      "stale": false
+    },
+    {
       "provider": "HabibQatar",
       "corridor": "qar-bdt",
       "sendCurrency": "QAR",
@@ -74,19 +87,6 @@
       "publishedAt": null,
       "fetchedAt": "2026-11-14T09:53:17.0162914Z",
       "stale": true
-    },
-    {
-      "provider": "AlMirqab",
-      "corridor": "qar-bdt",
-      "sendCurrency": "QAR",
-      "rate": 34.28,
-      "deliveryMethod": "Bank deposit",
-      "speed": "Not specified",
-      "partner": null,
-      "feeNote": null,
-      "publishedAt": null,
-      "fetchedAt": "2026-12-22T09:54:25.9767985Z",
-      "stale": false
     }
   ]
 }
