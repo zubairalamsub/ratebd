@@ -2,16 +2,16 @@
   "corridor": "omr-bdt",
   "sendCurrency": "OMR",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-23T09:41:55.6224288Z",
+  "generatedAt": "2026-12-24T09:57:56.0081628Z",
   "midMarket": {
-    "rate": 324.7025,
-    "usdBdt": 124.9800,
-    "usdBdtDate": "2026-12-23",
+    "rate": 324.5660,
+    "usdBdt": 124.9100,
+    "usdBdtDate": "2026-12-24",
     "usdBdtSource": "Bangladesh Bank (USD/BDT weighted average rate)",
-    "sendPerUsd": 0.38490616,
-    "crossRateDate": "2026-12-22",
+    "sendPerUsd": 0.38485244,
+    "crossRateDate": "2026-12-23",
     "crossRateSource": "fawazahmed0/currency-api",
-    "fetchedAt": "2026-12-23T09:39:38.9532105Z",
+    "fetchedAt": "2026-12-24T09:55:15.0805712Z",
     "stale": false
   },
   "providers": [
@@ -27,12 +27,12 @@
       "corridor": "omr-bdt",
       "sendCurrency": "OMR",
       "sendAmount": 100,
-      "rate": 324.7025,
+      "rate": 324.5660,
       "fee": 0,
-      "receiveAmount": 32470.25,
+      "receiveAmount": 32456.60,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-23T09:39:38.9532105Z",
+      "fetchedAt": "2026-12-24T09:55:15.0805712Z",
       "stale": false
     },
     {
@@ -40,12 +40,12 @@
       "corridor": "omr-bdt",
       "sendCurrency": "OMR",
       "sendAmount": 200,
-      "rate": 324.7025,
+      "rate": 324.5660,
       "fee": 0,
-      "receiveAmount": 64940.50,
+      "receiveAmount": 64913.20,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-23T09:39:38.9532105Z",
+      "fetchedAt": "2026-12-24T09:55:15.0805712Z",
       "stale": false
     }
   ],
@@ -72,7 +72,7 @@
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T09:40:56.7555481Z",
+      "fetchedAt": "2026-12-24T09:56:57.6610567Z",
       "stale": false
     },
     {
