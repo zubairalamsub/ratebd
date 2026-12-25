@@ -2,16 +2,16 @@
   "corridor": "usd-bdt",
   "sendCurrency": "USD",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-24T09:55:47.5588609Z",
+  "generatedAt": "2026-12-25T09:57:39.7783855Z",
   "midMarket": {
     "rate": 124.9100,
     "usdBdt": 124.9100,
     "usdBdtDate": "2026-12-24",
     "usdBdtSource": "Bangladesh Bank (USD/BDT weighted average rate)",
     "sendPerUsd": 1,
-    "crossRateDate": "2026-12-23",
+    "crossRateDate": "2026-12-25",
     "crossRateSource": "fawazahmed0/currency-api",
-    "fetchedAt": "2026-12-24T09:55:15.0805712Z",
+    "fetchedAt": "2026-12-25T09:57:24.7659003Z",
     "stale": false
   },
   "providers": [
@@ -23,7 +23,7 @@
     {
       "name": "BAExpress",
       "status": "stale",
-      "message": "FormatException: Implausible BA Express rate 0.000000 for usd-bdt (showing last good quote from 2026-12-23 09:39 UTC)"
+      "message": "HttpRequestException: The SSL connection could not be established, see inner exception. (showing last good quote from 2026-12-23 09:39 UTC)"
     }
   ],
   "quotes": [
@@ -37,7 +37,7 @@
       "receiveAmount": 62455.00,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-24T09:55:15.0805712Z",
+      "fetchedAt": "2026-12-25T09:57:24.7659003Z",
       "stale": false
     },
     {
@@ -63,7 +63,7 @@
       "receiveAmount": 124910.00,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-24T09:55:15.0805712Z",
+      "fetchedAt": "2026-12-25T09:57:24.7659003Z",
       "stale": false
     },
     {
@@ -92,13 +92,13 @@
       "provider": "SonaliExchange",
       "corridor": "usd-bdt",
       "sendCurrency": "USD",
-      "rate": 124.8,
+      "rate": 124.9,
       "deliveryMethod": "Not specified",
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2026-12-24T09:55:46.9215221Z",
+      "fetchedAt": "2026-12-25T09:57:31.1754142Z",
       "stale": false
     }
   ]

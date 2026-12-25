@@ -1,0 +1,105 @@
+{
+  "corridor": "kwd-bdt",
+  "sendCurrency": "KWD",
+  "receiveCurrency": "BDT",
+  "generatedAt": "2026-12-25T09:57:46.9681545Z",
+  "midMarket": {
+    "rate": 400.5419,
+    "usdBdt": 124.9100,
+    "usdBdtDate": "2026-12-24",
+    "usdBdtSource": "Bangladesh Bank (USD/BDT weighted average rate)",
+    "sendPerUsd": 0.31185248,
+    "crossRateDate": "2026-12-25",
+    "crossRateSource": "fawazahmed0/currency-api",
+    "fetchedAt": "2026-12-25T09:57:24.7659003Z",
+    "stale": false
+  },
+  "providers": [
+    {
+      "name": "MidMarket",
+      "status": "ok",
+      "message": null
+    },
+    {
+      "name": "AlMulla",
+      "status": "ok",
+      "message": null
+    }
+  ],
+  "quotes": [
+    {
+      "provider": "MidMarket",
+      "corridor": "kwd-bdt",
+      "sendCurrency": "KWD",
+      "sendAmount": 100,
+      "rate": 400.5419,
+      "fee": 0,
+      "receiveAmount": 40054.19,
+      "deliveryMethod": "Not applicable",
+      "speed": "Not applicable",
+      "fetchedAt": "2026-12-25T09:57:24.7659003Z",
+      "stale": false
+    },
+    {
+      "provider": "AlMulla",
+      "corridor": "kwd-bdt",
+      "sendCurrency": "KWD",
+      "sendAmount": 100,
+      "rate": 404.007757,
+      "fee": 1.250,
+      "receiveAmount": 39895.77,
+      "deliveryMethod": "Bank deposit",
+      "speed": "Within 3 days",
+      "fetchedAt": "2026-12-25T09:57:42.5423387Z",
+      "stale": false
+    },
+    {
+      "provider": "AlMulla",
+      "corridor": "kwd-bdt",
+      "sendCurrency": "KWD",
+      "sendAmount": 200,
+      "rate": 404.007757,
+      "fee": 1.250,
+      "receiveAmount": 80296.54,
+      "deliveryMethod": "Bank deposit",
+      "speed": "Within 3 days",
+      "fetchedAt": "2026-12-25T09:57:46.9677631Z",
+      "stale": false
+    },
+    {
+      "provider": "MidMarket",
+      "corridor": "kwd-bdt",
+      "sendCurrency": "KWD",
+      "sendAmount": 200,
+      "rate": 400.5419,
+      "fee": 0,
+      "receiveAmount": 80108.38,
+      "deliveryMethod": "Not applicable",
+      "speed": "Not applicable",
+      "fetchedAt": "2026-12-25T09:57:24.7659003Z",
+      "stale": false
+    }
+  ],
+  "postedRateProviders": [
+    {
+      "name": "Aman",
+      "status": "ok",
+      "message": null
+    }
+  ],
+  "postedRates": [
+    {
+      "provider": "Aman",
+      "corridor": "kwd-bdt",
+      "sendCurrency": "KWD",
+      "rate": 404.0551,
+      "deliveryMethod": "Not specified",
+      "speed": "Not specified",
+      "partner": null,
+      "feeNote": null,
+      "publishedAt": "2026-12-25T05:19:23.8347Z",
+      "fetchedAt": "2026-12-25T09:57:40.5215148Z",
+      "stale": false
+    }
+  ]
+}

@@ -2,16 +2,16 @@
   "corridor": "sar-bdt",
   "sendCurrency": "SAR",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-24T09:55:47.5605602Z",
+  "generatedAt": "2026-12-25T09:57:39.7813415Z",
   "midMarket": {
     "rate": 33.3093,
     "usdBdt": 124.9100,
     "usdBdtDate": "2026-12-24",
     "usdBdtSource": "Bangladesh Bank (USD/BDT weighted average rate)",
     "sendPerUsd": 3.75,
-    "crossRateDate": "2026-12-23",
+    "crossRateDate": "2026-12-25",
     "crossRateSource": "fawazahmed0/currency-api",
-    "fetchedAt": "2026-12-24T09:55:15.0805712Z",
+    "fetchedAt": "2026-12-25T09:57:24.7659003Z",
     "stale": false
   },
   "providers": [
@@ -32,7 +32,7 @@
       "receiveAmount": 33309.30,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-24T09:55:15.0805712Z",
+      "fetchedAt": "2026-12-25T09:57:24.7659003Z",
       "stale": false
     },
     {
@@ -45,7 +45,7 @@
       "receiveAmount": 66618.60,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-24T09:55:15.0805712Z",
+      "fetchedAt": "2026-12-25T09:57:24.7659003Z",
       "stale": false
     }
   ],
