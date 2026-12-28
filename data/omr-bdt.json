@@ -2,16 +2,16 @@
   "corridor": "omr-bdt",
   "sendCurrency": "OMR",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-27T09:54:51.6956384Z",
+  "generatedAt": "2026-12-28T10:57:59.3773218Z",
   "midMarket": {
     "rate": 325.6099,
     "usdBdt": 125.3400,
-    "usdBdtDate": "2026-12-27",
+    "usdBdtDate": "2026-12-28",
     "usdBdtSource": "Bangladesh Bank (USD/BDT weighted average rate)",
     "sendPerUsd": 0.38493911,
     "crossRateDate": "2026-12-27",
     "crossRateSource": "fawazahmed0/currency-api",
-    "fetchedAt": "2026-12-27T09:53:28.8515664Z",
+    "fetchedAt": "2026-12-28T10:56:31.9205651Z",
     "stale": false
   },
   "providers": [
@@ -32,7 +32,7 @@
       "receiveAmount": 32560.99,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-27T09:53:28.8515664Z",
+      "fetchedAt": "2026-12-28T10:56:31.9205651Z",
       "stale": false
     },
     {
@@ -45,7 +45,7 @@
       "receiveAmount": 65121.98,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-27T09:53:28.8515664Z",
+      "fetchedAt": "2026-12-28T10:56:31.9205651Z",
       "stale": false
     }
   ],
@@ -66,26 +66,26 @@
       "provider": "PKExchange",
       "corridor": "omr-bdt",
       "sendCurrency": "OMR",
-      "rate": 324.00,
+      "rate": 324.50,
       "deliveryMethod": "Bank deposit",
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
-      "publishedAt": "2026-12-26T20:00:00Z",
-      "fetchedAt": "2026-12-27T09:54:51.6942434Z",
+      "publishedAt": "2026-12-27T20:00:00Z",
+      "fetchedAt": "2026-12-28T10:57:59.375238Z",
       "stale": false
     },
     {
       "provider": "Unimoni",
       "corridor": "omr-bdt",
       "sendCurrency": "OMR",
-      "rate": 324.0000,
+      "rate": 324.4999,
       "deliveryMethod": "Not specified",
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2026-12-27T09:54:51.3207639Z",
+      "fetchedAt": "2026-12-28T10:57:58.5471676Z",
       "stale": false
     }
   ]
