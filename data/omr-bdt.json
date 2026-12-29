@@ -2,16 +2,16 @@
   "corridor": "omr-bdt",
   "sendCurrency": "OMR",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-28T10:57:59.3773218Z",
+  "generatedAt": "2026-12-29T10:32:43.5698606Z",
   "midMarket": {
-    "rate": 325.6099,
-    "usdBdt": 125.3400,
-    "usdBdtDate": "2026-12-28",
+    "rate": 325.6848,
+    "usdBdt": 125.3700,
+    "usdBdtDate": "2026-12-29",
     "usdBdtSource": "Bangladesh Bank (USD/BDT weighted average rate)",
-    "sendPerUsd": 0.38493911,
-    "crossRateDate": "2026-12-27",
+    "sendPerUsd": 0.38494276,
+    "crossRateDate": "2026-12-28",
     "crossRateSource": "fawazahmed0/currency-api",
-    "fetchedAt": "2026-12-28T10:56:31.9205651Z",
+    "fetchedAt": "2026-12-29T10:31:06.0684027Z",
     "stale": false
   },
   "providers": [
@@ -27,12 +27,12 @@
       "corridor": "omr-bdt",
       "sendCurrency": "OMR",
       "sendAmount": 100,
-      "rate": 325.6099,
+      "rate": 325.6848,
       "fee": 0,
-      "receiveAmount": 32560.99,
+      "receiveAmount": 32568.48,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-28T10:56:31.9205651Z",
+      "fetchedAt": "2026-12-29T10:31:06.0684027Z",
       "stale": false
     },
     {
@@ -40,12 +40,12 @@
       "corridor": "omr-bdt",
       "sendCurrency": "OMR",
       "sendAmount": 200,
-      "rate": 325.6099,
+      "rate": 325.6848,
       "fee": 0,
-      "receiveAmount": 65121.98,
+      "receiveAmount": 65136.96,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-28T10:56:31.9205651Z",
+      "fetchedAt": "2026-12-29T10:31:06.0684027Z",
       "stale": false
     }
   ],
@@ -63,29 +63,29 @@
   ],
   "postedRates": [
     {
-      "provider": "PKExchange",
-      "corridor": "omr-bdt",
-      "sendCurrency": "OMR",
-      "rate": 324.50,
-      "deliveryMethod": "Bank deposit",
-      "speed": "Not specified",
-      "partner": null,
-      "feeNote": null,
-      "publishedAt": "2026-12-27T20:00:00Z",
-      "fetchedAt": "2026-12-28T10:57:59.375238Z",
-      "stale": false
-    },
-    {
       "provider": "Unimoni",
       "corridor": "omr-bdt",
       "sendCurrency": "OMR",
-      "rate": 324.4999,
+      "rate": 325.2503,
       "deliveryMethod": "Not specified",
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T10:57:58.5471676Z",
+      "fetchedAt": "2026-12-29T10:32:42.9598688Z",
+      "stale": false
+    },
+    {
+      "provider": "PKExchange",
+      "corridor": "omr-bdt",
+      "sendCurrency": "OMR",
+      "rate": 325.25,
+      "deliveryMethod": "Bank deposit",
+      "speed": "Not specified",
+      "partner": null,
+      "feeNote": null,
+      "publishedAt": "2026-12-28T20:00:00Z",
+      "fetchedAt": "2026-12-29T10:32:43.5680335Z",
       "stale": false
     }
   ]
