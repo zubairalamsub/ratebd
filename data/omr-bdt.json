@@ -2,16 +2,16 @@
   "corridor": "omr-bdt",
   "sendCurrency": "OMR",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-29T10:32:43.5698606Z",
+  "generatedAt": "2026-12-30T10:26:06.7693312Z",
   "midMarket": {
-    "rate": 325.6848,
-    "usdBdt": 125.3700,
-    "usdBdtDate": "2026-12-29",
+    "rate": 326.1092,
+    "usdBdt": 125.5200,
+    "usdBdtDate": "2026-12-30",
     "usdBdtSource": "Bangladesh Bank (USD/BDT weighted average rate)",
-    "sendPerUsd": 0.38494276,
-    "crossRateDate": "2026-12-28",
+    "sendPerUsd": 0.38490171,
+    "crossRateDate": "2026-12-29",
     "crossRateSource": "fawazahmed0/currency-api",
-    "fetchedAt": "2026-12-29T10:31:06.0684027Z",
+    "fetchedAt": "2026-12-30T10:23:58.387222Z",
     "stale": false
   },
   "providers": [
@@ -27,12 +27,12 @@
       "corridor": "omr-bdt",
       "sendCurrency": "OMR",
       "sendAmount": 100,
-      "rate": 325.6848,
+      "rate": 326.1092,
       "fee": 0,
-      "receiveAmount": 32568.48,
+      "receiveAmount": 32610.92,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-29T10:31:06.0684027Z",
+      "fetchedAt": "2026-12-30T10:23:58.387222Z",
       "stale": false
     },
     {
@@ -40,12 +40,12 @@
       "corridor": "omr-bdt",
       "sendCurrency": "OMR",
       "sendAmount": 200,
-      "rate": 325.6848,
+      "rate": 326.1092,
       "fee": 0,
-      "receiveAmount": 65136.96,
+      "receiveAmount": 65221.84,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-29T10:31:06.0684027Z",
+      "fetchedAt": "2026-12-30T10:23:58.387222Z",
       "stale": false
     }
   ],
@@ -66,13 +66,13 @@
       "provider": "Unimoni",
       "corridor": "omr-bdt",
       "sendCurrency": "OMR",
-      "rate": 325.2503,
+      "rate": 325.2502,
       "deliveryMethod": "Not specified",
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2026-12-29T10:32:42.9598688Z",
+      "fetchedAt": "2026-12-30T10:26:06.7691421Z",
       "stale": false
     },
     {
@@ -84,8 +84,8 @@
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
-      "publishedAt": "2026-12-28T20:00:00Z",
-      "fetchedAt": "2026-12-29T10:32:43.5680335Z",
+      "publishedAt": "2026-12-29T20:00:00Z",
+      "fetchedAt": "2026-12-30T10:25:58.1603455Z",
       "stale": false
     }
   ]
