@@ -2,16 +2,16 @@
   "corridor": "kwd-bdt",
   "sendCurrency": "KWD",
   "receiveCurrency": "BDT",
-  "generatedAt": "2026-12-30T10:24:56.5873852Z",
+  "generatedAt": "2026-12-31T10:18:24.4786761Z",
   "midMarket": {
-    "rate": 402.7772,
+    "rate": 402.6106,
     "usdBdt": 125.5200,
     "usdBdtDate": "2026-12-30",
     "usdBdtSource": "Bangladesh Bank (USD/BDT weighted average rate)",
-    "sendPerUsd": 0.3116363,
-    "crossRateDate": "2026-12-29",
+    "sendPerUsd": 0.31176524,
+    "crossRateDate": "2026-12-30",
     "crossRateSource": "fawazahmed0/currency-api",
-    "fetchedAt": "2026-12-30T10:23:58.387222Z",
+    "fetchedAt": "2026-12-31T10:18:01.3837393Z",
     "stale": false
   },
   "providers": [
@@ -32,12 +32,12 @@
       "corridor": "kwd-bdt",
       "sendCurrency": "KWD",
       "sendAmount": 100,
-      "rate": 402.7772,
+      "rate": 402.6106,
       "fee": 0,
-      "receiveAmount": 40277.72,
+      "receiveAmount": 40261.06,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-30T10:23:58.387222Z",
+      "fetchedAt": "2026-12-31T10:18:01.3837393Z",
       "stale": false
     },
     {
@@ -45,12 +45,12 @@
       "corridor": "kwd-bdt",
       "sendCurrency": "KWD",
       "sendAmount": 100,
-      "rate": 400.0952986,
+      "rate": 399.6191685,
       "fee": 1.250,
-      "receiveAmount": 39509.41,
+      "receiveAmount": 39462.39,
       "deliveryMethod": "Bank deposit",
       "speed": "Within 2 days",
-      "fetchedAt": "2026-12-30T10:24:51.5810223Z",
+      "fetchedAt": "2026-12-31T10:18:20.146741Z",
       "stale": false
     },
     {
@@ -58,12 +58,12 @@
       "corridor": "kwd-bdt",
       "sendCurrency": "KWD",
       "sendAmount": 200,
-      "rate": 402.7772,
+      "rate": 402.6106,
       "fee": 0,
-      "receiveAmount": 80555.44,
+      "receiveAmount": 80522.12,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2026-12-30T10:23:58.387222Z",
+      "fetchedAt": "2026-12-31T10:18:01.3837393Z",
       "stale": false
     },
     {
@@ -71,12 +71,12 @@
       "corridor": "kwd-bdt",
       "sendCurrency": "KWD",
       "sendAmount": 200,
-      "rate": 400.0952986,
+      "rate": 399.6191685,
       "fee": 1.250,
-      "receiveAmount": 79518.94,
+      "receiveAmount": 79424.31,
       "deliveryMethod": "Bank deposit",
       "speed": "Within 2 days",
-      "fetchedAt": "2026-12-30T10:24:56.5870928Z",
+      "fetchedAt": "2026-12-31T10:18:24.4783695Z",
       "stale": false
     }
   ],
@@ -84,7 +84,7 @@
     {
       "name": "Aman",
       "status": "stale",
-      "message": "Implausible: rate 346.8381 is more than 10 % from the mid-market rate 402.7772 (showing last good rate from 2026-12-28 10:56 UTC)"
+      "message": "Implausible: rate 344.9120 is more than 10 % from the mid-market rate 402.6106 (showing last good rate from 2026-12-28 10:56 UTC)"
     }
   ],
   "postedRates": [
