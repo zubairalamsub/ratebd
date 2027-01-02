@@ -2,16 +2,16 @@
   "corridor": "aed-bdt",
   "sendCurrency": "AED",
   "receiveCurrency": "BDT",
-  "generatedAt": "2027-01-01T10:47:08.0378424Z",
+  "generatedAt": "2027-01-02T09:58:15.4626824Z",
   "midMarket": {
     "rate": 34.1784,
     "usdBdt": 125.5200,
     "usdBdtDate": "2026-12-30",
     "usdBdtSource": "Bangladesh Bank (USD/BDT weighted average rate)",
     "sendPerUsd": 3.6725,
-    "crossRateDate": "2026-12-31",
+    "crossRateDate": "2027-01-01",
     "crossRateSource": "fawazahmed0/currency-api",
-    "fetchedAt": "2027-01-01T10:46:58.9029139Z",
+    "fetchedAt": "2027-01-02T09:58:07.1019464Z",
     "stale": false
   },
   "providers": [
@@ -32,7 +32,7 @@
       "receiveAmount": 17089.20,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2027-01-01T10:46:58.9029139Z",
+      "fetchedAt": "2027-01-02T09:58:07.1019464Z",
       "stale": false
     },
     {
@@ -45,7 +45,7 @@
       "receiveAmount": 34178.40,
       "deliveryMethod": "Not applicable",
       "speed": "Not applicable",
-      "fetchedAt": "2027-01-01T10:46:58.9029139Z",
+      "fetchedAt": "2027-01-02T09:58:07.1019464Z",
       "stale": false
     }
   ],
@@ -86,8 +86,8 @@
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
-      "publishedAt": "2027-01-01T10:27:00Z",
-      "fetchedAt": "2027-01-01T10:46:59.7944616Z",
+      "publishedAt": "2027-01-02T05:06:00Z",
+      "fetchedAt": "2027-01-02T09:58:08.1796487Z",
       "stale": false
     },
     {
@@ -99,8 +99,8 @@
       "speed": "Not specified",
       "partner": null,
       "feeNote": null,
-      "publishedAt": "2027-01-01T10:27:00Z",
-      "fetchedAt": "2027-01-01T10:47:08.0115269Z",
+      "publishedAt": "2027-01-02T09:42:00Z",
+      "fetchedAt": "2027-01-02T09:58:15.4364208Z",
       "stale": false
     },
     {
@@ -126,7 +126,7 @@
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2027-01-01T10:46:59.1073474Z",
+      "fetchedAt": "2027-01-02T09:58:07.2207559Z",
       "stale": false
     },
     {
@@ -139,7 +139,7 @@
       "partner": null,
       "feeNote": null,
       "publishedAt": null,
-      "fetchedAt": "2027-01-01T10:47:01.1095444Z",
+      "fetchedAt": "2027-01-02T09:58:07.9448606Z",
       "stale": false
     }
   ]
